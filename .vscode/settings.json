@@ -1,0 +1,17 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "C:\\Users\\Rudy\\esp\\v5.3.1\\esp-idf",
+  "idf.toolsPathWin": "C:\\Users\\Rudy\\.espressif",
+  "idf.pythonInstallPath": "C:\\Users\\Rudy\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.portWin": "COM3",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32c6"
+  },
+  "clangd.path": "C:\\Users\\Rudy\\.espressif\\tools\\esp-clang\\16.0.1-fe4f10a809\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=C:\\Users\\Rudy\\.espressif\\tools\\riscv32-esp-elf\\esp-13.2.0_20240530\\riscv32-esp-elf\\bin\\riscv32-esp-elf-gcc.exe",
+    "--compile-commands-dir=c:\\Users\\Rudy\\ESPIDFProjects\\spi_lcd_touch\\build"
+  ],
+  "idf.flashType": "UART"
+}
